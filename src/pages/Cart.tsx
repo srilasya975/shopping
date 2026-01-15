@@ -10,7 +10,7 @@ const Cart = () => {
             <div className="w-full px-4 sm:px-6 lg:px-8 py-16 text-center min-h-screen bg-gray-50 dark:bg-gray-950 transition-colors duration-300">
                 <div className="flex justify-center mb-6">
                     <div className="bg-blue-50 p-4 rounded-full">
-                        <ShoppingBag className="w-12 h-12 text-blue-500" />
+                        <ShoppingBag className="w-12 h-12 text-green-500" />
                     </div>
                 </div>
                 <h2 className="text-2xl font-bold text-gray-900 mb-4">Your cart is empty</h2>
