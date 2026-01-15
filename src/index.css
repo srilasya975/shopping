@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-gray-950: #030712;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.animate-scroll {
+    animation: scroll 20s linear infinite;
+}
+
+@layer base {
+    body {
+        @apply bg-white text-gray-900 transition-colors duration-300;
+    }
+}
+
+:root.dark body {
+    @apply bg-gray-950 text-gray-50;
+}
